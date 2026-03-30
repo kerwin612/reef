@@ -1,0 +1,17 @@
+# .air.toml — Go hot reload config for dev mode
+root = "."
+tmp_dir = "tmp"
+
+[build]
+  cmd = "go build -o ./tmp/reef ./cmd/reef"
+  bin = "./tmp/reef"
+  args_bin = ["--config", "/tmp/reef-dev.yaml", "--dev"]
+  include_ext = ["go", "yaml"]
+  exclude_dir = ["tmp", "bin", "console", "probe", "node_modules", "testdata", ".turbo"]
+  delay = 1000
+
+[log]
+  time = false
+
+[misc]
+  clean_on_exit = true

@@ -1,0 +1,19 @@
+{
+  "name": "reef-probe",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "type": "module",
+  "description": "Reef Probe — OpenClaw plugin for runtime diagnostics forwarding",
+  "openclaw": {
+    "extensions": ["./index.ts"]
+  },
+  "scripts": {
+    "dev": "echo \"probe: no dev server\"",
+    "build": "tsc",
+    "lint": "echo 'probe lint: no rules configured yet' && exit 0",
+    "test": "echo \"probe: no tests yet\" && exit 0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

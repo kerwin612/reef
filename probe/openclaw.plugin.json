@@ -1,0 +1,13 @@
+{
+  "id": "reef-probe",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "reefUrl": {
+        "type": "string",
+        "default": "http://127.0.0.1:9521"
+      }
+    }
+  }
+}

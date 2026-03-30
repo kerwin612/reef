@@ -1,0 +1,21 @@
+# Reef configuration
+# Copy to reef.yaml and adjust values.
+
+server:
+  host: "0.0.0.0"
+  port: 9520
+  # token: "your-secret-token"   # Uncomment to require Bearer auth for API
+
+modules:
+  observer:
+    openclaw:
+      stateDir: ""               # Leave empty for auto-discovery (~/.openclaw)
+      # gateway:
+      #   url: "http://localhost:18789"
+      #   token: ""
+    # enhancement:
+    #   listenPort: 9521
+    scan:
+      intervalSeconds: 10
+      maxScanLines: 1000
+      headTailThreshold: 500

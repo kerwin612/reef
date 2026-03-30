@@ -1,0 +1,38 @@
+# Go
+/reef
+*.exe
+*.test
+*.out
+vendor/
+
+# Node
+node_modules/
+console/dist/
+probe/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+/bin/
+/dist/
+/tmp/
+
+# Turbo
+.turbo/
+
+# Config (local overrides)
+reef.yaml
+configs/reef.yaml
+
+# Test coverage
+coverage/
+*.coverprofile

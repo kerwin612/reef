@@ -1,0 +1,3 @@
+{"type":"session","id":"sess-001","version":1,"timestamp":"2026-03-27T10:00:00Z"}
+{"message":{"role":"user","content":"之前的对话内容","sender":"ou_abc123","senderLabel":"张三"},"timestamp":1743148800000}
+{"message":{"role":"assistant","content":[{"type":"text","text":"之前的回复"}],"usage":{"input":200,"output":100,"totalTokens":300,"cost":{"input":0.0006,"output":0.0005,"cacheRead":0,"cacheWrite":0,"total":0.0011}}},"timestamp":1743148801000}

@@ -1,0 +1,21 @@
+{
+  "feishu:dm:ou_abc123": {
+    "sessionId": "sess-001",
+    "totalTokens": 3600,
+    "inputTokens": 2400,
+    "outputTokens": 1200,
+    "contextTokens": 200000,
+    "model": "claude-sonnet-4-20250514",
+    "totalTokensFresh": true,
+    "updatedAt": 1743235250000
+  },
+  "feishu:grp:chat_xyz:sender:ou_def456": {
+    "sessionId": "sess-002",
+    "totalTokens": 1500,
+    "inputTokens": 1000,
+    "outputTokens": 500,
+    "model": "gpt-4o",
+    "totalTokensFresh": true,
+    "updatedAt": 1743235100000
+  }
+}

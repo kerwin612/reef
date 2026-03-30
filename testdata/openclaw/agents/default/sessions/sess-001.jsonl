@@ -1,0 +1,7 @@
+{"type":"session","id":"sess-001","version":1,"timestamp":"2026-03-29T14:22:00Z"}
+{"message":{"role":"user","content":"帮我查下本月考勤","sender":"ou_abc123","senderLabel":"张三"},"timestamp":1743235321000}
+{"message":{"role":"assistant","content":[{"type":"tool_use","id":"tu_001","name":"feishu_get_attendance","input":{"month":"2026-03"}}],"usage":{"input":340,"output":50,"totalTokens":390,"cost":{"input":0.001,"output":0.0003,"cacheRead":0,"cacheWrite":0,"total":0.0013}}},"timestamp":1743235322000}
+{"message":{"role":"user","content":[{"type":"tool_result","tool_use_id":"tu_001","content":"22天正常, 1天请假(3月15日事假)"}]},"timestamp":1743235323000}
+{"message":{"role":"assistant","content":[{"type":"text","text":"本月您的考勤情况如下：\n• 正常出勤：22 天\n• 请假：1 天（3月15日，事假）"}],"usage":{"input":540,"output":186,"totalTokens":726,"cost":{"input":0.0016,"output":0.0009,"cacheRead":0,"cacheWrite":0,"total":0.0025}}},"timestamp":1743235324000}
+{"message":{"role":"user","content":"3月15号那天是什么假？","sender":"ou_abc123","senderLabel":"张三"},"timestamp":1743235335000}
+{"message":{"role":"assistant","content":[{"type":"text","text":"3月15日是事假，不是病假或年假。"}],"usage":{"input":680,"output":42,"totalTokens":722,"cost":{"input":0.002,"output":0.0002,"cacheRead":0,"cacheWrite":0,"total":0.0022}}},"timestamp":1743235336000}
